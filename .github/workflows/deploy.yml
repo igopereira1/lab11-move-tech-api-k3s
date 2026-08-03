@@ -4,7 +4,7 @@ on:
   push:
     branches:
       # Branch inicial para validação dos alunos no Lab H3.
-      #- feature/container_registry
+      - feature/container_registry
       # Descomente a linha abaixo para produção/entrega final se necessário:
       - main
   pull_request:
@@ -15,9 +15,9 @@ permissions:
   contents: read
 
 env:
-  MGC_REGION: br-se1
+  MGC_REGION: br-ne1
   # TODO: Alunos devem garantir que o nome do registry bate com o criado no painel da MGC
-  REGISTRY_NAME: cr_git_hub
+  REGISTRY_NAME: cr_move_api
   IMAGE_NAME: move-tech-orders-api
   # Como os arquivos Dockerfile/manifestos estão na raiz do repo inicial:
   BUILD_CONTEXT: .
