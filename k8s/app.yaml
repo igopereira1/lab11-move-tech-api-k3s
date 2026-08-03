@@ -12,9 +12,11 @@ spec:
       labels:
         app: orders-api
     spec:
+      imagePullSecrets:
+      - name: mgc-registry-secret
       containers:
       - name: orders-api
-        image: $IMAGE
+        image: container-registry.br-ne1.magalu.cloud/cr_move_api/move-tech-orders-api:latest
         ports:
         - containerPort: 8000
         livenessProbe:
